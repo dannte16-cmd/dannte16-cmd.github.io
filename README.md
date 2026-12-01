@@ -812,13 +812,7 @@ document.addEventListener('keydown', e => { if(e.key === 'Escape') cerrarFoto();
     AQUÍ VA TU DISEÑO DE CANVA EMBEBIDO 
     Instrucciones abajo del código para obtener el iframe
   -->
-  <div style="position: relative; width: 100%; height: 0; padding-top: 75%;
- padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
- border-radius: 8px; will-change: transform;">
-  <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
-    src="https://canva.link/39o7xejr0x16rva" allowfullscreen="allowfullscreen" allow="fullscreen">
-  </iframe>
-</div>
+  <div style="position: relative; width: 100%; height: 0; padding-top: 129.4118%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;">  <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"    src="https://www.canva.com/design/DAHcgL5xExo/RBsC_Q6EQrVV4SFRE8rhuQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">  </iframe></div><a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHcgL5xExo&#x2F;RBsC_Q6EQrVV4SFRE8rhuQ&#x2F;view?utm_content=DAHcgL5xExo&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Copia de Revista Castek Arquitectos</a> de Carlos De Castilla
 <a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHWhlOfDug&#x2F;DuJxOAABDN5EiLDedulumQ&#x2F;view?utm_content=DAHWhlOfDug&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Residencial Caementi</a> de Paloma Cortés
 </section>
 
